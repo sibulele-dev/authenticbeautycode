@@ -1,0 +1,38 @@
+export const products = [
+  {
+    id: "1",
+    name: "Velvet Rouge",
+    price: 199,
+    image: "https://picsum.photos/seed/velvet/800/800",
+    description: "A bold, velvety matte finish.",
+    shades: ["Crimson", "Berry", "Wine"],
+    category: "Matte",
+  },
+  {
+    id: "2",
+    name: "Nude Blush",
+    price: 159,
+    image: "https://picsum.photos/seed/nude/800/800",
+    description: "Soft everyday nude shade.",
+    shades: ["Peach", "Warm Nude"],
+    category: "Satin",
+  },
+  {
+    id: "3",
+    name: "Rose Glow",
+    price: 189,
+    image: "https://picsum.photos/seed/rose/800/800",
+    description: "Luminous satin finish.",
+    shades: ["Rose", "Blush"],
+    category: "Satin",
+  },
+  {
+    id: "4",
+    name: "Crimson Kiss",
+    price: 209,
+    image: "https://picsum.photos/seed/crimson/800/800",
+    description: "High-pigment long-lasting shade.",
+    shades: ["Crimson", "Ruby"],
+    category: "Matte",
+  },
+];
